@@ -1,0 +1,15 @@
+{
+  "short_name": "SketchSpace",
+  "name": "SketchSpace - A real-time collaborative whiteboard",
+  "icons": [
+    {
+      "src": "sketchspace-nav.png",
+      "type": "image/png",
+      "sizes": "192x192 512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1a1a2e",
+  "background_color": "#1a1a2e"
+} 

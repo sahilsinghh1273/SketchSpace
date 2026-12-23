@@ -1,0 +1,28 @@
+# Dependencies
+/node_modules
+/client/node_modules
+
+# Build folder from client
+/client/build
+
+# Environment files
+.env
+/server/.env
+
+# Log files
+*.log
+npm-debug.log*
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Agent files
+
+*plan*.md
+*notes*.md
+*plan*.txt
+*notes*.txt
+
+# Interview preparation materials
+interview_prep/
